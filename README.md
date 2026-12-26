@@ -1,13 +1,14 @@
-
 # AI-Based Cyber Threat Detection Framework
 
 ## Overview
 
-The AI-Based Cyber Threat Detection Framework is a machine learning-based project designed to identify potentially malicious network traffic.
+The **AI-Based Cyber Threat Detection Framework** is a machine learning-based application designed to identify potentially malicious network traffic.
 
-The project uses network traffic data and machine learning techniques to classify network activity as benign or malicious.
+The system analyses network traffic data and uses a trained machine learning classification model to classify network activity as **Benign** or **Malicious**.
 
-It aims to demonstrate how artificial intelligence can assist in detecting suspicious network behaviour.
+It includes an interactive Streamlit dashboard that allows users to upload network traffic CSV files, generate predictions, view threat severity, and analyse detection results.
+
+The project demonstrates how Artificial Intelligence and Machine Learning can support network security and intrusion detection.
 
 ## Objectives
 
@@ -16,80 +17,160 @@ It aims to demonstrate how artificial intelligence can assist in detecting suspi
 - Train a machine learning classification model.
 - Detect potentially malicious network activity.
 - Evaluate model performance using standard metrics.
-- Display prediction results through a web dashboard.
+- Visualise network traffic and threat detection results.
+- Provide an interactive web-based dashboard.
 
 ## Technology Stack
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Streamlit
-- Joblib
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning |
+| Matplotlib | Data visualisation |
+| Seaborn | Statistical visualisation |
+| Streamlit | Interactive web dashboard |
+| Joblib | Model saving and loading |
 
 ## Dataset
 
-This project uses the CIC-IDS2017 dataset published by the Canadian Institute for Cybersecurity.
+This project uses the **CIC-IDS2017 dataset**, published by the Canadian Institute for Cybersecurity.
 
-Dataset page:
-https://www.unb.ca/cic/datasets/ids-2017.html
+Dataset: https://www.unb.ca/cic/datasets/ids-2017.html
 
-The dataset contains labelled network flows representing benign and different types of malicious network activity.
+The dataset contains labelled network traffic flows representing benign activity and different types of cyberattacks.
 
-## Planned Project Structure
+Selected CIC-IDS2017 traffic records were used for preprocessing, model training, and evaluation.
+
+**Note:** The original dataset and large CSV files are kept locally and are not included in this GitHub repository.
+
+## Machine Learning Model
+
+The project uses a **Random Forest Classifier** to classify network traffic.
+
+The model performs binary classification:
+
+- **Benign (0):** Normal network traffic.
+- **Malicious (1):** Potentially malicious network traffic.
+
+The trained model is saved using Joblib and loaded by the Streamlit application for predictions.
+
+## Model Performance
+
+The model was evaluated using a stratified train-test split of the prepared dataset.
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 99.92% |
+| Precision | 99.91% |
+| Recall | 99.91% |
+| F1-Score | 99.91% |
+
+### Confusion Matrix
+
+| | Predicted Benign | Predicted Attack |
+|---|---:|---:|
+| Actual Benign | 2,798 | 2 |
+| Actual Attack | 2 | 2,144 |
+
+**Evaluation note:** These results represent performance on the held-out test split from the prepared CIC-IDS2017 data. They should not be interpreted as guaranteed performance on unseen real-world network environments.
+
+## Application Features
+
+- Interactive Cyber Threat Detection dashboard.
+- CSV file upload for network traffic analysis.
+- Automated network traffic classification.
+- Attack probability calculation.
+- Threat severity categorisation.
+- Detection summary and visualisations.
+- Confusion matrix and model performance metrics.
+- Downloadable prediction results.
+
+## Project Structure
 
 ```text
 AI-Based-Cyber-Threat-Detection-Framework/
 │
-├── dataset/
+├── dataset/                  # Local dataset files (not uploaded)
+│
 ├── models/
+│   ├── cyber_threat_model.pkl
+│   └── model_metrics.json
+│
 ├── notebooks/
+│
 ├── src/
+│   ├── inspect_dataset.py
+│   ├── prepare_dataset.py
+│   └── train_model.py
+│
+├── app.py                    # Streamlit dashboard
 ├── requirements.txt
 ├── PROJECT_PROGRESS.md
 ├── README.md
 └── .gitignore
 ```
 
-## Installation
+## Installation and Setup
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/stutiuykz/AI-Based-Cyber-Threat-Detection-Framework.git
 ```
 
-Navigate to the project:
+### 2. Navigate to the project directory
 
 ```bash
 cd AI-Based-Cyber-Threat-Detection-Framework
 ```
 
-Create a virtual environment:
+### 3. Create a virtual environment
 
 ```bash
 py -m venv venv
 ```
 
-Activate it on Windows PowerShell:
+### 4. Activate the virtual environment
+
+For Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
+### 6. Run the application
+
+```bash
+python -m streamlit run app.py
+```
+
+The dashboard will open in your web browser.
+
+## Screenshots
+
+Screenshots of the application dashboard and prediction results will be added here.
+
+<!-- Add screenshots after capturing them from the running application. -->
+
+## Deployment
+
+**Live Application:** [Add your Streamlit Community Cloud URL after deployment]
+
 ## Project Status
 
-Currently under development.
+The machine learning model has been trained, the Streamlit dashboard has been developed, and CSV upload and prediction functionality have been tested.
 
-Refer to [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) for daily development updates.
+The project is currently undergoing final documentation and deployment preparation.
+
+For development updates, refer to [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
 
 ## Dataset Reference
 
@@ -98,3 +179,12 @@ Iman Sharafaldin, Arash Habibi Lashkari, and Ali A. Ghorbani.
 "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization."
 
 4th International Conference on Information Systems Security and Privacy (ICISSP), 2018.
+
+## Future Scope
+
+- Extend detection capabilities to additional cyberattack categories.
+- Evaluate the model on independent network traffic datasets.
+- Explore real-time network traffic monitoring.
+- Improve detection of previously unseen attacks.
+- Integrate explainable AI techniques to understand model predictions.
+- Enhance dashboard reporting and threat visualisation.
