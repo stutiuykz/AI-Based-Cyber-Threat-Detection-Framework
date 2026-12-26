@@ -1,0 +1,49 @@
+{
+    "accuracy": 0.9991912656692277,
+    "precision": 0.9990680335507922,
+    "recall": 0.9990680335507922,
+    "f1_score": 0.9990680335507922,
+    "test_records": 4946,
+    "training_records": 19780,
+    "total_features": 78,
+    "confusion_matrix": [
+        [
+            2798,
+            2
+        ],
+        [
+            2,
+            2144
+        ]
+    ],
+    "classification_report": {
+        "Benign": {
+            "precision": 0.9992857142857143,
+            "recall": 0.9992857142857143,
+            "f1-score": 0.9992857142857143,
+            "support": 2800.0
+        },
+        "Attack": {
+            "precision": 0.9990680335507922,
+            "recall": 0.9990680335507922,
+            "f1-score": 0.9990680335507922,
+            "support": 2146.0
+        },
+        "accuracy": 0.9991912656692277,
+        "macro avg": {
+            "precision": 0.9991768739182533,
+            "recall": 0.9991768739182533,
+            "f1-score": 0.9991768739182533,
+            "support": 4946.0
+        },
+        "weighted avg": {
+            "precision": 0.9991912656692277,
+            "recall": 0.9991912656692277,
+            "f1-score": 0.9991912656692277,
+            "support": 4946.0
+        }
+    },
+    "model_name": "Random Forest",
+    "test_size": 0.2,
+    "random_state": 42
+}
