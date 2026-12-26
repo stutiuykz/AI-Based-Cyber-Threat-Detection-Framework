@@ -10,6 +10,40 @@ It includes an interactive Streamlit dashboard that allows users to upload netwo
 
 The project demonstrates how Artificial Intelligence and Machine Learning can support network security and intrusion detection.
 
+
+## Application Screenshots
+
+### 1. Dashboard Overview
+
+The dashboard provides an overview of the cyber threat detection system, including system status, key metrics and navigation.
+
+![Dashboard Overview 1](screenshots/dashboard-overview-1.png)
+
+![Dashboard Overview 2](screenshots/dashboard-overview-2.png)
+
+![Dashboard Overview 3](screenshots/dashboard-overview-3.png)
+
+### 2. Model Performance
+
+This section displays the trained model's evaluation metrics, including accuracy, precision, recall, F1-score and confusion matrix.
+
+![Model Performance 1](screenshots/model-performance-1.png)
+
+![Model Performance 2](screenshots/model-performance-2.png)
+
+![Model Performance 3](screenshots/model-performance-3.png)
+
+![Model Performance 4](screenshots/model-performance-4.png)
+
+### 3. Threat Detection Results
+
+The application analyses uploaded network traffic and displays classification results, attack probabilities and threat severity.
+
+![Threat Detection Results 1](screenshots/threat-detection-results-1.png)
+
+![Threat Detection Results 2](screenshots/threat-detection-results-2.png)
+
+
 ## Objectives
 
 - Analyse network traffic data.
