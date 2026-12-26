@@ -1,4 +1,4 @@
-**Status:** In Development
+**Status:** In Deployment phase
 # Project Progress
 
 ## AI-Based Cyber Threat Detection Framework
