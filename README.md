@@ -261,10 +261,9 @@ python -m streamlit run app.py
 
 The dashboard will open in your web browser.
 
-## Deployment
+## 🚀 Live Demo
 
-**Live Application:** [Add your Streamlit Community Cloud URL after deployment]
-
+**Access the deployed application:** [AI-Based Cyber Threat Detection Framework](https://ai-based-cyber-threat-detection-framework.streamlit.app/)
 
 ## Dataset Reference
 
