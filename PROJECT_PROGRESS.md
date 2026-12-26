@@ -37,16 +37,10 @@
 - [x] Uploaded project files to GitHub.
 
 ### 5. Deployment
-- [ ] Deploy application using Streamlit Community Cloud.
-- [ ] Test the deployed application.
-- [ ] Add the live application URL to README.
-
-### 6. Future Improvements
-- [ ] Test model generalization on additional independent datasets.
-- [ ] Explore multiclass attack classification.
-- [ ] Improve prediction explainability.
-- [ ] Explore real-time network traffic monitoring.
-
+- [x] Deploy application using Streamlit Community Cloud.
+- [x] Test the deployed application.
+- [x] Add the live application URL to README.
+  
 ---
 
 **Current Status:** Dataset preparation, model training, dashboard development, and initial application testing are completed. Cloud deployment and further validation remain pending.
