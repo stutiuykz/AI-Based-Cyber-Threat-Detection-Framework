@@ -121,6 +121,79 @@ The model was evaluated using a stratified train-test split of the prepared data
 - Confusion matrix and model performance metrics.
 - Downloadable prediction results.
 
+## System Architecture
+
+The framework consists of two main workflows: model development and network traffic detection.
+
+### 1. Model Training Workflow
+
+```text
+CIC-IDS2017 Dataset
+        |
+        v
+Data Inspection
+        |
+        v
+Data Preprocessing
+        |
+        v
+Feature Selection and Label Encoding
+        |
+        v
+Train-Test Split
+        |
+        v
+Random Forest Classifier
+        |
+        +----------------------+
+        |                      |
+        v                      v
+Trained Model (.pkl)    Model Evaluation
+        |                (Accuracy, Precision,
+        |                 Recall, F1-Score)
+        |
+        v
+Saved Model for Prediction
+```
+
+### 2. Network Traffic Detection Workflow
+
+```text
+User Uploads Network Traffic CSV
+                |
+                v
+       Input Feature Validation
+                |
+                v
+       Data Preprocessing
+                |
+                v
+       Load Trained Model
+                |
+                v
+       Prediction Engine
+                |
+                v
+       Benign / Malicious Classification
+                |
+                v
+       Attack Probability Calculation
+                |
+                v
+       Threat Severity Analysis
+                |
+                v
+       Streamlit Dashboard
+                |
+                v
+       Results, Charts and Summary
+                |
+                v
+       Download Prediction Report
+```
+
+**Note:** Input validation and report download are shown as workflow stages; their implementation should be verified against the current application code.
+
 ## Project Structure
 
 ```text
