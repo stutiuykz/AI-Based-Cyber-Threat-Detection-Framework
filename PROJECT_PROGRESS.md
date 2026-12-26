@@ -1,40 +1,55 @@
-
-# Project Progress Tracker
-
-## Project: AI-Based Cyber Threat Detection Framework
-
 **Status:** In Development
+# Project Progress
 
-### Day 1 — Project Setup
-- [x] Created GitHub repository
-- [x] Created project folder structure
-- [x] Created Python virtual environment
-- [x] Installed required libraries
-- [x] Added requirements.txt and .gitignore
+## AI-Based Cyber Threat Detection Framework
 
-### Day 2 — Dataset Preparation
-- [ ] Download CIC-IDS2017 dataset
-- [ ] Inspect dataset and features
-- [ ] Handle missing and invalid values
-- [ ] Remove duplicate records
-- [ ] Prepare training and testing data
-- [ ] Save processed dataset
+**Project Status:** Core development completed; deployment pending.
 
-### Day 3 — Model Development and Dashboard
-- [ ] Train Random Forest classifier
-- [ ] Evaluate model performance
-- [ ] Generate confusion matrix
-- [ ] Save trained model
-- [ ] Develop Streamlit dashboard
-- [ ] Test prediction functionality
-- [ ] Complete project documentation
+### 1. Dataset
+- [x] Selected CIC-IDS2017 dataset.
+- [x] Downloaded and extracted dataset.
+- [x] Inspected network traffic data.
+- [x] Prepared and cleaned the dataset.
+- [x] Converted traffic labels into benign and attack classes.
 
-### Final Deliverables
-- [ ] Working machine learning model
-- [ ] Interactive Streamlit dashboard
-- [ ] Evaluation results
-- [ ] GitHub documentation and screenshots
+### 2. Machine Learning Model
+- [x] Implemented Random Forest classifier.
+- [x] Trained and evaluated the model.
+- [x] Saved the trained model.
+- [x] Saved model evaluation metrics.
+- [x] Achieved 99.92% accuracy on the held-out test split.
 
+### 3. Application Development
+- [x] Developed Streamlit dashboard.
+- [x] Integrated trained machine learning model.
+- [x] Implemented CSV upload functionality.
+- [x] Implemented network traffic predictions.
+- [x] Added attack probability and threat severity analysis.
+- [x] Added visualizations and prediction summaries.
+- [x] Added downloadable prediction reports.
+- [x] Tested CSV upload and prediction functionality.
+
+### 4. Documentation and GitHub
+- [x] Created project README.
+- [x] Added system architecture and workflow.
+- [x] Added application screenshots.
+- [x] Added requirements.txt.
+- [x] Uploaded project files to GitHub.
+
+### 5. Deployment
+- [ ] Deploy application using Streamlit Community Cloud.
+- [ ] Test the deployed application.
+- [ ] Add the live application URL to README.
+
+### 6. Future Improvements
+- [ ] Test model generalization on additional independent datasets.
+- [ ] Explore multiclass attack classification.
+- [ ] Improve prediction explainability.
+- [ ] Explore real-time network traffic monitoring.
+
+---
+
+**Current Status:** Dataset preparation, model training, dashboard development, and initial application testing are completed. Cloud deployment and further validation remain pending.
 **Dataset:** CIC-IDS2017  
 **Language:** Python  
 **ML Library:** Scikit-learn
