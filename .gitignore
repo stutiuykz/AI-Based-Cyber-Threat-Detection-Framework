@@ -184,3 +184,7 @@ venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# CIC-IDS2017 dataset files (keep local, don't upload to GitHub)
+dataset/**/*.csv
+dataset/**/*.zip
