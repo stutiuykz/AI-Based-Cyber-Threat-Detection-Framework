@@ -590,7 +590,6 @@ if uploaded_file is not None:
                 color="#00b8d9"
             )
 
-            # ---------------- NETWORK TRAFFIC DISTRIBUTION ----------------
 
             traffic_labels = ["Benign", "Potential Attack"]
             traffic_values = [
