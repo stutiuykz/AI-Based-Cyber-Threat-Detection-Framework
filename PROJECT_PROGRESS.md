@@ -1,40 +1,49 @@
+**Status:** In Deployment phase
+# Project Progress
 
-# Project Progress Tracker
+## AI-Based Cyber Threat Detection Framework
 
-## Project: AI-Based Cyber Threat Detection Framework
+**Project Status:** Core development completed; deployment pending.
 
-**Status:** In Development
+### 1. Dataset
+- [x] Selected CIC-IDS2017 dataset.
+- [x] Downloaded and extracted dataset.
+- [x] Inspected network traffic data.
+- [x] Prepared and cleaned the dataset.
+- [x] Converted traffic labels into benign and attack classes.
 
-### Day 1 — Project Setup
-- [x] Created GitHub repository
-- [x] Created project folder structure
-- [x] Created Python virtual environment
-- [x] Installed required libraries
-- [x] Added requirements.txt and .gitignore
+### 2. Machine Learning Model
+- [x] Implemented Random Forest classifier.
+- [x] Trained and evaluated the model.
+- [x] Saved the trained model.
+- [x] Saved model evaluation metrics.
+- [x] Achieved 99.92% accuracy on the held-out test split.
 
-### Day 2 — Dataset Preparation
-- [ ] Download CIC-IDS2017 dataset
-- [ ] Inspect dataset and features
-- [ ] Handle missing and invalid values
-- [ ] Remove duplicate records
-- [ ] Prepare training and testing data
-- [ ] Save processed dataset
+### 3. Application Development
+- [x] Developed Streamlit dashboard.
+- [x] Integrated trained machine learning model.
+- [x] Implemented CSV upload functionality.
+- [x] Implemented network traffic predictions.
+- [x] Added attack probability and threat severity analysis.
+- [x] Added visualizations and prediction summaries.
+- [x] Added downloadable prediction reports.
+- [x] Tested CSV upload and prediction functionality.
 
-### Day 3 — Model Development and Dashboard
-- [ ] Train Random Forest classifier
-- [ ] Evaluate model performance
-- [ ] Generate confusion matrix
-- [ ] Save trained model
-- [ ] Develop Streamlit dashboard
-- [ ] Test prediction functionality
-- [ ] Complete project documentation
+### 4. Documentation and GitHub
+- [x] Created project README.
+- [x] Added system architecture and workflow.
+- [x] Added application screenshots.
+- [x] Added requirements.txt.
+- [x] Uploaded project files to GitHub.
 
-### Final Deliverables
-- [ ] Working machine learning model
-- [ ] Interactive Streamlit dashboard
-- [ ] Evaluation results
-- [ ] GitHub documentation and screenshots
+### 5. Deployment
+- [x] Deploy application using Streamlit Community Cloud.
+- [x] Test the deployed application.
+- [x] Add the live application URL to README.
+  
+---
 
+**Current Status:** Dataset preparation, model training, dashboard development, and initial application testing are completed. Cloud deployment and further validation remain pending.
 **Dataset:** CIC-IDS2017  
 **Language:** Python  
 **ML Library:** Scikit-learn

@@ -261,23 +261,9 @@ python -m streamlit run app.py
 
 The dashboard will open in your web browser.
 
-## Screenshots
+## 🚀 Live Demo
 
-Screenshots of the application dashboard and prediction results will be added here.
-
-<!-- Add screenshots after capturing them from the running application. -->
-
-## Deployment
-
-**Live Application:** [Add your Streamlit Community Cloud URL after deployment]
-
-## Project Status
-
-The machine learning model has been trained, the Streamlit dashboard has been developed, and CSV upload and prediction functionality have been tested.
-
-The project is currently undergoing final documentation and deployment preparation.
-
-For development updates, refer to [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
+**Access the deployed application:** [AI-Based Cyber Threat Detection Framework](https://ai-based-cyber-threat-detection-framework.streamlit.app/)
 
 ## Dataset Reference
 
