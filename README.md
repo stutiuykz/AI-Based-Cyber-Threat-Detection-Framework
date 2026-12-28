@@ -263,7 +263,7 @@ The dashboard will open in your web browser.
 
 ## 🚀 Live Demo
 
-**Access the deployed application:** [AI-Based Cyber Threat Detection Framework](https://ai-based-cyber-threat-detection-framework.streamlit.app/)
+**Access the deployed application:** [AI-Based Cyber Threat Detection Framework] (https://ai-based-cyber-threat-detection-framework.streamlit.app/)
 
 ## Dataset Reference
 
