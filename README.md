@@ -265,6 +265,24 @@ The dashboard will open in your web browser.
 
 **Access the deployed application:** [AI-Based Cyber Threat Detection Framework] (https://ai-based-cyber-threat-detection-framework.streamlit.app/)
 
+## Sample Datasets for Testing
+
+To test the AI-Based Cyber Threat Detection Framework, download any of the following sample CSV datasets and upload them through the CSV uploader in the [Live Application](https://ai-based-cyber-threat-detection-framework.streamlit.app/).
+
+| Sample Dataset | Description | Download |
+|---|---|---|
+| Benign Traffic | 100 records of normal network traffic | [Download CSV](sample_data/sample-01-benign.csv) |
+| DDoS Attack Traffic | 100 records of DDoS attack traffic | [Download CSV](sample_data/sample-02-ddos-attack.csv) |
+| Mixed Traffic | 50 benign and 50 DDoS attack records | [Download CSV](sample_data/sample-03-mixed-traffic.csv) |
+
+**Instructions:**
+1. Download a sample CSV file.
+2. Open the [Live Application](https://ai-based-cyber-threat-detection-framework.streamlit.app/).
+3. Upload the downloaded CSV file.
+4. View the predicted threats, classification results, and visualizations.
+
+**Note:** These sample datasets are derived from the CIC-IDS2017 dataset and are provided for demonstration and testing purposes.
+
 ## Dataset Reference
 
 Iman Sharafaldin, Arash Habibi Lashkari, and Ali A. Ghorbani.
