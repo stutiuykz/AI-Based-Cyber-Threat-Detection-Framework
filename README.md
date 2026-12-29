@@ -147,10 +147,11 @@ To test the AI-Based Cyber Threat Detection Framework, download any of the follo
 | Mixed Traffic | 50 benign and 50 DDoS attack records | [Download CSV](sample_data/sample-03-mixed-traffic.csv) |
 
 **Instructions:**
-1. Download a sample CSV file.
-2. Open the [Live Application](https://ai-based-cyber-threat-detection-framework.streamlit.app/).
+1. Download a sample CSV file from github redirected tab.
+2. Open the [Live Application](https://ai-based-cyber-threat-detection-framework.streamlit.app/) in new tab.
 3. Upload the downloaded CSV file.
 4. View the predicted threats, classification results, and visualizations.
+5. Download the analysis report.
 
 **Note:** These sample datasets are derived from the CIC-IDS2017 dataset and are provided for demonstration and testing purposes.
 
